@@ -1,0 +1,13 @@
+---
+- name: Print automation message
+  ansible.builtin.debug:
+    msg: "{{ common_message }}"
+  notify: report completion
+
+- name: Write execution marker file
+  ansible.builtin.copy:
+    dest: "{{ common_output_file }}"
+    content: |
+      timestamp: {{ lookup('pipe', 'date -Iseconds') }}
+      message: {{ common_message }}
+      inventory_file: {{ inventory_file | default('n/a') }}

@@ -1,0 +1,6 @@
+---
+- name: Baseline automation entrypoint
+  hosts: all
+  gather_facts: false
+  roles:
+    - role: common

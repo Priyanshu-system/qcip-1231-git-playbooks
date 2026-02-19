@@ -1,0 +1,11 @@
+---
+galaxy_info:
+  author: qcip
+  description: baseline common role
+  min_ansible_version: "2.15"
+  license: MIT
+  platforms:
+    - name: Ubuntu
+      versions:
+        - jammy
+dependencies: []

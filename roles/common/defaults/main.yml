@@ -1,0 +1,3 @@
+---
+common_message: "QCIP-1231 default message"
+common_output_file: "/tmp/qcip-1231.txt"

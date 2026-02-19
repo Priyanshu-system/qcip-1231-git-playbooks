@@ -1,0 +1,4 @@
+---
+- name: report completion
+  ansible.builtin.debug:
+    msg: "common role completed"
